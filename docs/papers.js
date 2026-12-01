@@ -32,7 +32,8 @@ const papers = [
     citationAuthors: "G. S. Brennan, T. B. Thompson, H. Oliveri, V. Vinje, G. Ringstad, P. K. Eide, A. Goriely, and M. E. Rognes",
     title: "Heterogeneity in human brain clearance adds resilience against tauopathy",
     venue: "bioRxiv",
-    doi: "10.1101/2025.06.03.657596"
+    doi: "10.1101/2025.06.03.657596",
+    note: "Under second revision at PNAS"
   },
 
   {
@@ -48,7 +49,7 @@ const papers = [
     citationAuthors: "H. Oliveri, T. Lessinnes, D. E. Moulton, and A. Goriely",
     title: "Chirality and handedness of bodies and fields",
     venue: "Reviews of Modern Physics",
-    note: "Accepted",
+    note: "In production",
     doi: "10.1103/vwnt-54zf"
   },
 
@@ -63,8 +64,7 @@ const papers = [
     ],
     citationAuthors: "H. Oliveri, C. Godin, and I. Cheddadi",
     title: "Towards an active matter theory of plant morphogenesis",
-    venue: "Quantitative Plant Biology",
-    note: "Accepted",
+    venue: "Quantitative Plant Biology, 7:e18, 1–15",
     doi: "10.1017/qpb.2026.10048"
   },
 

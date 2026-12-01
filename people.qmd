@@ -8,7 +8,7 @@ title: "People"
 <img src="images/nanda.png"
      alt="Nanda Krishna Prabhakaranpillai Ushakumari"
      style="width: 90px; height: 90px; object-fit: cover; border-radius: 50%; float: left; margin-right: 1.5rem; margin-bottom: 1rem;">
-**Nanda Krishna Prabhakaranpillai Ushakumari** uses multiscale modelling to study the role of cell shape and organisation in determining the elastic properties of plant tissues.
+**Nanda Krishna** uses multiscale modelling to study the role of cell shape and organisation in determining the mechanical properties of plant tissues.
 
 ## Collaborators
 

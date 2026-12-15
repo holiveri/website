@@ -12,7 +12,7 @@ title: "Hadrien Oliveri"
      alt="Hadrien Oliveri"
      style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; float: left; margin-right: 3rem; margin-bottom: 1rem;">
 
-I am an applied mathematician working at the interface of nonlinear mechanics, elasticity, growth, and biological morphogenesis.
+I am an applied mathematician working at the interface of nonlinear mechanics, elasticity, growth, and biophysics.
 
 My research develops mathematical models for how biological and soft material systems grow, deform, and control their shape.
 
